@@ -1,0 +1,260 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Island+Moments&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+:root {
+  --secondary-color: #00DC82;
+  --primary-color: #00DC82;
+  --primary-icon: #1c835b;
+  --heading-color: #fff;
+  --text-color: #f2f2f2;
+  /* --font-name: "Montserrat", sans-serif; */
+  /* --subtitle-font-name: "Island Moments", cursive; */
+  --font-name: "Michroma", sans-serif;
+  --subtitle-font-name:"Michroma", sans-serif;
+
+
+  --gradient-bg: linear-gradient(
+        to right,
+        rgb(0, 220, 130),
+        rgb(54, 228, 218),
+        rgb(22, 167, 158)
+    );
+    --primary-bg: linear-gradient(
+      #010213,
+      #0b111d,
+      #010213
+    );
+  --border-r: 20px;
+  --card-color: #10172E;
+  --secondary-border: 2px solid #394364;
+  --inactive-color: #394364;
+}
+h2,h3{
+  color: var(--text-color);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:global(body) {
+  font-family: 'Michroma', sans-serif;
+}
+body {
+  font-family: var(--font-name);
+}
+
+
+::selection{
+  background-color: var(--secondary-color);
+  color: black;
+}
+
+/* scroll-bar starts here */
+body::-webkit-scrollbar{
+  width: 0.5rem;
+}
+
+body::-webkit-scrollbar-track{
+  background: var(--primary-bg);
+}
+
+body::-webkit-scrollbar-thumb{
+  background: var(--text-color);
+  border-radius: 0.125rem;
+}
+/* scroll-bar ends here */
+
+
+section {
+  padding: 50px 0px;
+  background: var(--primary-bg);
+}
+
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+  color: #ffffff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+a {
+  text-decoration: none;
+  color: unset;
+}
+ul {
+  list-style: none;
+}
+
+.primary__btn a{
+  text-decoration: none;
+  color: rgb(224, 224, 224);
+}
+.primary__btn a:hover{
+  color: rgb(255, 255, 255);
+}
+.primary__btn {
+  /* background: var(--secondary-color) !important;
+  border: none !important;
+  border-radius: 50px !important; */
+  padding: 0.25rem 1rem 0.3rem !important;
+  font-size: 1.125em !important;
+  cursor: pointer !important;
+  border-radius: 12.5px !important;
+  
+  position: relative !important;
+  border: none !important;
+  background-color: rgb(0, 0, 32) !important;
+  transition: all 200ms ease !important;
+}
+.primary__btn:hover{
+  color: white !important;
+  background-color: black !important;
+}
+
+.primary__btn::before {
+  content: "" !important;
+  position: absolute !important;
+  background: linear-gradient(
+      to right,
+      rgb(0, 220, 130),
+      rgb(54, 228, 218),
+      rgb(22, 167, 158)
+  ) !important;
+  inset: -2px !important;
+  z-index: -1 !important;
+  border-radius: 12.5px !important;
+  transition: all 200ms ease !important;
+}
+
+.primary__btn:hover::before {
+  box-shadow: rgba(0, 220, 130, 0.5) 0px 0px 10px 0px,
+      rgba(54, 228, 218, 0.5) 0px 0px 20px 0px !important;
+}
+
+
+
+
+/* .primary__btn a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: #fff;
+} */
+/* .primary__btn a:hover {
+  color: inherit;
+} */
+.secondary__btn {
+  background: transparent !important;
+  color: #0b2727 !important;
+  border: none !important;
+  font-weight: 500 !important;
+}
+
+.secondary__btn a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: var(--heading-color);
+}
+
+.secondary__btn a:hover {
+  color: var(--secondary-color);
+}
+
+.section_subtitle {
+  /* background: #1E293B; */
+  /* font-family: var(--subtitle-font-name); */
+  /* width: max-content; */
+  /* padding: 5px 1rem 10px; */
+
+  /* border-radius: var(--border-r); */
+  font-weight: 500;
+  font-size: 2.5rem;
+  color: var(--secondary-color);
+}
+
+
+@media only screen and (max-width: 992px) {
+  .primary__btn a, .secondary__btn a {
+    font-size: 0.9rem;
+  }
+
+  .primary__btn, .secondary__btn, .btn-dark {
+    padding: 0.1rem 1.1rem 0.35rem!important;
+  }
+  .section{
+    padding: 40px 0;;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .section__subtitle {
+    font-size: 1.3rem;
+  }
+}
+
+
+/* Section Container */
+.section {
+  position: relative;
+  padding: 4rem 2rem;
+  background: linear-gradient(to bottom, #02010a, #0e1b2a); /* example background */
+  color: #ffffff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Optional dark overlay for background contrast */
+/* .section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.1); /* dark overlay */
+  /* z-index: 0;
+} */ */
+.section::before {
+  background: rgba(0, 0, 0, 0.1); /* Less darkness */
+}
+
+
+/* Ensures content stays above the overlay */
+.section * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Subtitle text (e.g., What We Serve) */
+/* .section_subtitle {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #f0f0f0; /* bright enough */
+  /* margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6); */
+/* } */ */
+
+/* Main heading text (e.g., We Offer Our Best Services) */
+.section_title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .section_title {
+    font-size: 2rem;
+  }
+
+  .section_subtitle {
+    font-size: 1rem;
+  }
+}

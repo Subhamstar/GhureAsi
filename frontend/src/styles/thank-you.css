@@ -1,0 +1,46 @@
+/* .thank__you {
+    font-display: 4rem;
+    color: green;
+}
+
+.thank__you h1 {
+    font-size: 3.6rem;
+    font-family: var(--subtitle-font-name);
+} */
+
+/* Glowing background animation */
+.animated__bg {
+  /* background: linear-gradient(-45deg, #0d0670, #055c29, #06176c, #04d7f3, #361008, #067378); */
+  background: linear-gradient(-45deg, #0d0670, #055c29, #06176c, #04d7f3, #0a044e, #067378);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Optional: subtle floating */
+.thank__you {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}

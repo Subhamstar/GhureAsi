@@ -1,0 +1,19 @@
+.google-button {
+    background-color: #f1f1f1;         /* Same as Login button background */
+    color: black;
+    padding: 0.5rem 1rem;              /* Similar padding as Login */
+    border: none;
+    border-radius: 0.5rem;             /* Matches "Login" button roundness */
+    width: 100%;                       /* Full width */
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .google-button:hover {
+    color: white;
+    background-color: #0db537;
+  }
+  
